@@ -16,10 +16,10 @@ Grading rubric per domain area. Review regularly. Quality must not regress.
 
 | Domain | Tests | Docs | Architecture | Overall | Notes |
 |--------|-------|------|-------------|---------|-------|
-| — | — | — | — | — | Project not yet scored |
+| Pet Logic | F | B | C | C | Infrastructure initialized, no code yet |
 
 ## Review Log
 
 | Date | Domain | Change | Reason |
 |------|--------|--------|--------|
-| — | — | — | — |
+| 2026-05-16 | Pet Logic | F -> C | Initialized docs and architecture scaffold |

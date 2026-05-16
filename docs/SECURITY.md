@@ -4,20 +4,19 @@
 
 ## Threat Model
 
-[Fill per project — what are we protecting? From whom?]
+- **What are we protecting?**: User desktop environment (from crashes) and local configuration files.
+- **From whom?**: Malicious assets (if external themes are supported).
 
 ## Authentication & Authorization
 
-[Fill per project — auth strategy, token management, RBAC.]
+- No authentication required for this local desktop application.
 
 ## Data Protection
 
-[Fill per project — encryption at rest/transit, PII handling, data retention.]
+- **Local Config**: Stored in standard user data directories. No sensitive PII.
+- **Keystroke Logging**: **CRITICAL**: The application detects keystrokes to trigger animations BUT MUST NOT store, log, or transmit keystrokes.
 
 ## Dependencies
 
-[Fill per project — dependency audit process, vulnerability scanning.]
-
-## Incident Response
-
-[Fill per project — security incident procedures, disclosure policy.]
+- Regular audits of cross-platform framework (e.g., Tauri/Electron) and UI libraries.
+- Pin dependencies to specific versions to prevent supply-chain attacks.
