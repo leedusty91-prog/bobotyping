@@ -10,15 +10,24 @@
     "frontendDist": "../dist"
   },
   "app": {
+    "macOSPrivateApi": true,
     "windows": [
       {
         "title": "bobotyping",
-        "width": 400,
-        "height": 400,
+        "width": 200,
+        "height": 200,
+        "x": 1200,
+        "y": 600,
         "transparent": true,
         "decorations": false,
         "alwaysOnTop": true,
-        "resizable": false
+        "resizable": false,
+        "skipTaskbar": true,
+        "shadow": false,
+        "minWidth": 80,
+        "minHeight": 80,
+        "maxWidth": 600,
+        "maxHeight": 600
       }
     ],
     "security": {
